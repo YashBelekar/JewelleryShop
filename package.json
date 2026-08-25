@@ -1,0 +1,30 @@
+{
+  "name": "jewellery-shop-integrated",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Jewellery Shop Website - Integrated project combining all 10 modules (Auth, Home, Shop, Product Details & AI Try-On, User Dashboard, About/Blog/Contact, Admin Dashboard, Customer & AI Management, Order & Sales Management, CMS & Website Settings)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "import:fonts": "node scripts/setup-fonts.mjs",
+    "preview": "vite preview",
+    "seed": "node scripts/seed-db.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.575.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.2",
+    "vite": "^7.2.4"
+  }
+}
